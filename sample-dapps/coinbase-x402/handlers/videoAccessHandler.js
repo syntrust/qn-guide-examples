@@ -7,7 +7,7 @@ export function videoAccessHandler(req, res) {
     log("Processing video access request");
     
     // Send the video content page
-    res.sendFile(path.join(process.cwd(), "public", "video-content.html"));
+    res.sendFile(path.join(process.cwd(), "protected", "video-content.html"));
     
     log(`Request completed in ${Date.now() - startTime}ms`);
   } catch (error) {
